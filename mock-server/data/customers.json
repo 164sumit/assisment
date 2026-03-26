@@ -1,0 +1,222 @@
+[
+    {
+        "customer_id": 1,
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com",
+        "phone": "555-0101",
+        "address": "123 Main St, City, State 12345",
+        "date_of_birth": "1985-06-15",
+        "account_balance": 5000.75,
+        "created_at": "2023-01-15T10:30:00Z"
+    },
+    {
+        "customer_id": 2,
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "email": "jane.smith@example.com",
+        "phone": "555-0102",
+        "address": "456 Oak Ave, City, State 12345",
+        "date_of_birth": "1990-03-22",
+        "account_balance": 7500.25,
+        "created_at": "2023-01-16T14:45:00Z"
+    },
+    {
+        "customer_id": 3,
+        "first_name": "Robert",
+        "last_name": "Johnson",
+        "email": "robert.johnson@example.com",
+        "phone": "555-0103",
+        "address": "789 Pine Rd, City, State 12345",
+        "date_of_birth": "1982-11-08",
+        "account_balance": 12000.00,
+        "created_at": "2023-01-17T09:15:00Z"
+    },
+    {
+        "customer_id": 4,
+        "first_name": "Emily",
+        "last_name": "Williams",
+        "email": "emily.williams@example.com",
+        "phone": "555-0104",
+        "address": "321 Elm St, City, State 12345",
+        "date_of_birth": "1995-07-30",
+        "account_balance": 3200.50,
+        "created_at": "2023-01-18T16:20:00Z"
+    },
+    {
+        "customer_id": 5,
+        "first_name": "Michael",
+        "last_name": "Brown",
+        "email": "michael.brown@example.com",
+        "phone": "555-0105",
+        "address": "654 Maple Dr, City, State 12345",
+        "date_of_birth": "1988-02-14",
+        "account_balance": 8900.75,
+        "created_at": "2023-01-19T11:30:00Z"
+    },
+    {
+        "customer_id": 6,
+        "first_name": "Sarah",
+        "last_name": "Davis",
+        "email": "sarah.davis@example.com",
+        "phone": "555-0106",
+        "address": "987 Cedar Ln, City, State 12345",
+        "date_of_birth": "1992-09-19",
+        "account_balance": 6400.25,
+        "created_at": "2023-01-20T13:45:00Z"
+    },
+    {
+        "customer_id": 7,
+        "first_name": "David",
+        "last_name": "Miller",
+        "email": "david.miller@example.com",
+        "phone": "555-0107",
+        "address": "147 Birch Blvd, City, State 12345",
+        "date_of_birth": "1987-05-25",
+        "account_balance": 15000.00,
+        "created_at": "2023-01-21T08:20:00Z"
+    },
+    {
+        "customer_id": 8,
+        "first_name": "Lisa",
+        "last_name": "Wilson",
+        "email": "lisa.wilson@example.com",
+        "phone": "555-0108",
+        "address": "258 Spruce Way, City, State 12345",
+        "date_of_birth": "1993-12-03",
+        "account_balance": 4200.50,
+        "created_at": "2023-01-22T15:10:00Z"
+    },
+    {
+        "customer_id": 9,
+        "first_name": "James",
+        "last_name": "Moore",
+        "email": "james.moore@example.com",
+        "phone": "555-0109",
+        "address": "369 Fir St, City, State 12345",
+        "date_of_birth": "1984-08-17",
+        "account_balance": 9800.75,
+        "created_at": "2023-01-23T12:05:00Z"
+    },
+    {
+        "customer_id": 10,
+        "first_name": "Jennifer",
+        "last_name": "Taylor",
+        "email": "jennifer.taylor@example.com",
+        "phone": "555-0110",
+        "address": "741 Willow Ave, City, State 12345",
+        "date_of_birth": "1991-04-11",
+        "account_balance": 11200.25,
+        "created_at": "2023-01-24T17:30:00Z"
+    },
+    {
+        "customer_id": 11,
+        "first_name": "William",
+        "last_name": "Anderson",
+        "email": "william.anderson@example.com",
+        "phone": "555-0111",
+        "address": "852 Poplar Rd, City, State 12345",
+        "date_of_birth": "1986-10-28",
+        "account_balance": 7600.50,
+        "created_at": "2023-01-25T09:45:00Z"
+    },
+    {
+        "customer_id": 12,
+        "first_name": "Patricia",
+        "last_name": "Thomas",
+        "email": "patricia.thomas@example.com",
+        "phone": "555-0112",
+        "address": "963 Ash St, City, State 12345",
+        "date_of_birth": "1994-01-05",
+        "account_balance": 5300.75,
+        "created_at": "2023-01-26T14:20:00Z"
+    },
+    {
+        "customer_id": 13,
+        "first_name": "Richard",
+        "last_name": "Jackson",
+        "email": "richard.jackson@example.com",
+        "phone": "555-0113",
+        "address": "159 Cherry Ln, City, State 12345",
+        "date_of_birth": "1983-06-12",
+        "account_balance": 13500.00,
+        "created_at": "2023-01-27T10:15:00Z"
+    },
+    {
+        "customer_id": 14,
+        "first_name": "Linda",
+        "last_name": "White",
+        "email": "linda.white@example.com",
+        "phone": "555-0114",
+        "address": "357 Oak Dr, City, State 12345",
+        "date_of_birth": "1996-03-20",
+        "account_balance": 2800.25,
+        "created_at": "2023-01-28T16:30:00Z"
+    },
+    {
+        "customer_id": 15,
+        "first_name": "Thomas",
+        "last_name": "Harris",
+        "email": "thomas.harris@example.com",
+        "phone": "555-0115",
+        "address": "753 Maple Way, City, State 12345",
+        "date_of_birth": "1989-11-07",
+        "account_balance": 9100.50,
+        "created_at": "2023-01-29T13:40:00Z"
+    },
+    {
+        "customer_id": 16,
+        "first_name": "Barbara",
+        "last_name": "Martin",
+        "email": "barbara.martin@example.com",
+        "phone": "555-0116",
+        "address": "951 Birch Ave, City, State 12345",
+        "date_of_birth": "1990-07-14",
+        "account_balance": 6700.75,
+        "created_at": "2023-01-30T11:25:00Z"
+    },
+    {
+        "customer_id": 17,
+        "first_name": "Charles",
+        "last_name": "Thompson",
+        "email": "charles.thompson@example.com",
+        "phone": "555-0117",
+        "address": "852 Spruce Rd, City, State 12345",
+        "date_of_birth": "1985-09-22",
+        "account_balance": 14300.25,
+        "created_at": "2023-01-31T09:50:00Z"
+    },
+    {
+        "customer_id": 18,
+        "first_name": "Elizabeth",
+        "last_name": "Garcia",
+        "email": "elizabeth.garcia@example.com",
+        "phone": "555-0118",
+        "address": "741 Willow Ln, City, State 12345",
+        "date_of_birth": "1992-02-18",
+        "account_balance": 3900.50,
+        "created_at": "2023-02-01T15:15:00Z"
+    },
+    {
+        "customer_id": 19,
+        "first_name": "Joseph",
+        "last_name": "Martinez",
+        "email": "joseph.martinez@example.com",
+        "phone": "555-0119",
+        "address": "639 Poplar St, City, State 12345",
+        "date_of_birth": "1987-12-03",
+        "account_balance": 10800.75,
+        "created_at": "2023-02-02T12:30:00Z"
+    },
+    {
+        "customer_id": 20,
+        "first_name": "Margaret",
+        "last_name": "Robinson",
+        "email": "margaret.robinson@example.com",
+        "phone": "555-0120",
+        "address": "528 Ash Ave, City, State 12345",
+        "date_of_birth": "1993-05-16",
+        "account_balance": 7200.25,
+        "created_at": "2023-02-03T18:40:00Z"
+    }
+]
